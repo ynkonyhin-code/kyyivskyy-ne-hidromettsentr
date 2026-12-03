@@ -1,11 +1,5 @@
 {
  "days": {
-  "2026-11-03": [
-   "morning",
-   "ad_day",
-   "ad_night",
-   "evening"
-  ],
   "2026-11-04": [
    "morning",
    "ad_day",
@@ -19,6 +13,9 @@
   ],
   "2026-11-06": [
    "morning",
+   "ad_day"
+  ],
+  "2026-12-03": [
    "ad_day"
   ]
  }
